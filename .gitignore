@@ -1,0 +1,39 @@
+# =====================
+# Unity
+# =====================
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+Trade Tides_BurstDebugInformation_DoNotShip/
+
+# =====================
+# Visual Studio
+# =====================
+.vs/
+*.csproj
+*.sln
+.vsconfig
+
+# =====================
+# Firebase / Gradle
+# =====================
+.utmp/
+.gradle/
+
+# =====================
+# OS
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Firebase configs
+# =====================
+google-services.json
+google-services-desktop.json
+Assets/Firebase/Plugins/x86_64/
